@@ -14,20 +14,31 @@ public class HashTable<K, V> implements MyMap<K, V> {
   }
 
   public static <K, V> HashTable<K, V> emptyTable() {
-    return new HashTable<K, V>[10];
+    
   }
 
   public V getItem(K key) {
-    return table.get(key);
+    return
   }
 
-  public void setItem(K key, V value) { }
+  public void setItem(K key, V value) {
 
-  public void removeItem(K key) { }
+  }
 
-  public boolean contains(K key) { }
+  public void removeItem(K key) {
 
-  public int size() { }
+  }
 
-  public HashNode<K, V> entries() { }
+  public boolean contains(K key) {
+
+  }
+
+
+  public int size() {
+    return size;
+  }
+
+  public HashNode<K, V> entries() {
+
+  }
 }
