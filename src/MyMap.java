@@ -8,7 +8,7 @@ public interface MyMap<K, V> {
 
   public void setItem(K key, V value);
 
-  public void removeItem(K key);
+  public V removeItem(K key);
 
   public boolean contains(K key);
 
