@@ -15,26 +15,23 @@ public class HashTable<K, V> implements MyMap<K, V> {
 
   public static <K, V> HashTable<K, V> emptyTable() {
     HashNode<K, V>[] table = new HashNode[10];
-
     return new HashTable(table, 10);
-
-
   }
 
   public V getItem(K key) {
-    return
+
   }
 
   public void setItem(K key, V value) {
 
   }
 
-  public void removeItem(K key) {
+  public V removeItem(K key) {
 
   }
 
   public boolean contains(K key) {
-
+    if ()
   }
 
 
