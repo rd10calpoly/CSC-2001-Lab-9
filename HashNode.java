@@ -1,5 +1,5 @@
-// Name: 
-/* TODO: Complete data definition of the record
+// Name: Randy Duong, Peter Wang
+/* TODO: Complete data definition of the record:
 
 
 

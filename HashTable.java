@@ -1,6 +1,7 @@
 /*     TODO
-Name:
-Design Recipe and Data Definition of Class
+Name: Randy Duong, Peter Wang
+Design Recipe and Data Definition of Class:
+
 */
 public class HashTable<K, V> implements MyMap<K, V> {
   
@@ -13,5 +14,20 @@ public class HashTable<K, V> implements MyMap<K, V> {
   }
 
   public static <K, V> HashTable<K, V> emptyTable() {
+    return new HashTable<K, V>[10];
   }
+
+  public V getItem(K key) {
+    return table.get(key);
+  }
+
+  public void setItem(K key, V value) { }
+
+  public void removeItem(K key) { }
+
+  public boolean contains(K key) { }
+
+  public int size() { }
+
+  public HashNode<K, V> entries() { }
 }
