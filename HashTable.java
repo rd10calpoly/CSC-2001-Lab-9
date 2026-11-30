@@ -14,7 +14,9 @@ public class HashTable<K, V> implements MyMap<K, V> {
   }
 
   public static <K, V> HashTable<K, V> emptyTable() {
-    return new HashTable<K, V>[10];
+    HashNode<K, V>[] table = new HashNode[10];
+
+    return new HashTable(table, 10);
   }
 
   public V getItem(K key) {
