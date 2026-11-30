@@ -14,7 +14,7 @@ public class HashTable<K, V> implements MyMap<K, V> {
   }
 
   public static <K, V> HashTable<K, V> emptyTable() {
-    
+
   }
 
   public V getItem(K key) {
